@@ -168,7 +168,14 @@ button {
   grid-template-rows: auto 1fr;
   gap: var(--spacing-2xl);
 }
-
+.sidebar .logo {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  align-items: center;
+}
+.sidebar .logo-img {
+  height: 40px;
+}
 /* sidebar #############*/
 
 /* main **************/
