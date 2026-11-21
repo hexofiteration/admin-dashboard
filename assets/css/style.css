@@ -160,15 +160,17 @@ button {
   justify-self: end;
 }
 /* header #############*/
-
+/* sidebar **************/
 .sidebar {
   background-color: var(--Purple-700);
-  grid-row: 1/8;
+  grid-row: 1/3;
+  padding: var(--spacing-m);
 }
+
+/* sidebar #############*/
 
 /* main **************/
 .main {
-  display: grid;
   background-color: var(--light-grey-4);
   grid-template-columns: 3fr 1fr;
   grid-template-rows: 1fr 1fr;
