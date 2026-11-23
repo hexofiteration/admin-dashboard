@@ -180,6 +180,7 @@ button {
 .sidebar nav > ul {
   display: grid;
   gap: var(--spacing-l);
+  margin-bottom: calc(var(--spacing-4xl) + var(--spacing-m));
 }
 /* sidebar #############*/
 
