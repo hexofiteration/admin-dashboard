@@ -176,6 +176,11 @@ button {
 .sidebar .logo-img {
   height: 40px;
 }
+
+.sidebar nav > ul {
+  display: grid;
+  gap: var(--spacing-l);
+}
 /* sidebar #############*/
 
 /* main **************/
