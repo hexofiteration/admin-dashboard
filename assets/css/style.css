@@ -189,6 +189,8 @@ button {
   background-color: var(--light-grey-4);
   grid-template-columns: 3fr 1fr;
   grid-template-rows: 1fr 1fr;
+  padding: var(--spacing-l);
+  gap: var(--spacing-l);
 }
 
 /* projects **************/
