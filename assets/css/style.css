@@ -69,7 +69,9 @@ h1 {
 .sidebar a {
   font-size: 1.25rem;
 }
-
+.announcements .card-body {
+  font-size: 0.85rem;
+}
 .sidebar a,
 .header-top .name,
 .header-bottom .greeting p,
@@ -224,4 +226,21 @@ button {
   height: 25px;
 }
 /* projects #############*/
+
+/* announcements **************/
+.announcements {
+  background-color: var(--white);
+  padding: var(--spacing-l);
+  border-radius: 8px;
+}
+.announcements .card {
+}
+
+.announcements .card:not(:last-child) {
+  margin-bottom: var(--spacing-m);
+}
+.announcements .card:not(:first-child) {
+  margin-top: var(--spacing-m);
+}
+/* announcements #############*/
 /* main #############*/
