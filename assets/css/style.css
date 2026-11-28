@@ -245,4 +245,27 @@ button {
   margin-top: var(--spacing-m);
 }
 /* announcements #############*/
+
+/* trending **************/
+.trending {
+  background-color: var(--white);
+  padding: var(--spacing-l);
+  border-radius: 8px;
+}
+.trending-projects {
+  display: grid;
+  gap: var(--spacing-l);
+}
+.trending-projects li {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+.trending-projects .image-placeholder {
+  grid-row: 1/3;
+}
+.trending-projects .project-title {
+  grid-column: 2/3;
+}
+/* trending #############*/
+
 /* main #############*/
