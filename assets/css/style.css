@@ -195,6 +195,9 @@ button {
   gap: var(--spacing-l);
 }
 
+.main h2 {
+  margin-bottom: var(--spacing-s);
+}
 /* projects **************/
 .article-project {
   grid-row: 1/3;
