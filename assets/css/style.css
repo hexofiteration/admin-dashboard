@@ -146,6 +146,21 @@ button {
   grid-template-columns: 4fr 1fr 2fr;
   align-items: center;
 }
+.input-group {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--spacing-m);
+}
+.input-group .icon {
+  height: 30px;
+  display: block;
+}
+input[type="search"] {
+  border-radius: 16px;
+  border: none;
+  background-color: var(--light-grey-4);
+}
+
 .header .profile {
   display: flex;
   gap: var(--spacing-l);
