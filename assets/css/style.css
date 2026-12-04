@@ -227,6 +227,7 @@ button {
 
 .card-actions .icon {
   height: 25px;
+  filter: contrast(0.35);
 }
 /* projects #############*/
 
