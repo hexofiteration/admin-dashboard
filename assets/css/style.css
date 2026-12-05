@@ -160,7 +160,9 @@ input[type="search"] {
   border: none;
   background-color: var(--light-grey-4);
 }
-
+.icon-notifications {
+  justify-self: end;
+}
 .header .profile {
   display: flex;
   gap: var(--spacing-l);
