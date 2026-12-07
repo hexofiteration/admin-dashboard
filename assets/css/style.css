@@ -160,7 +160,7 @@ input[type="search"] {
   border: none;
   background-color: var(--light-grey-4);
 }
-.icon-notifications {
+.icon .notifications {
   justify-self: end;
 }
 .header .profile {
