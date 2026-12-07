@@ -145,6 +145,7 @@ button {
   display: grid;
   grid-template-columns: 4fr 1fr 2fr;
   align-items: center;
+  gap: var(--spacing-l);
 }
 .input-group {
   display: grid;
@@ -160,7 +161,7 @@ input[type="search"] {
   border: none;
   background-color: var(--light-grey-4);
 }
-.icon .notifications {
+.header-top button {
   justify-self: end;
 }
 .header .profile {
